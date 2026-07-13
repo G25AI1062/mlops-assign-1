@@ -1,0 +1,13 @@
+
+==========================
+Model: Decision Tree Regressor
+==========================
+MAE  : 2.72
+MSE  : 17.82
+RMSE : 4.22
+R2   : 0.76
+
+
+Average MSE Score: 17.8156
+
+
